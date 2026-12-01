@@ -1,11 +1,11 @@
-/* Body Design */
+
 body {
     background-color: lightblue;
     margin: 0;
     padding: 20px;
 }
 
-/* Main Container */
+
 .container {
     width: 400px;
     margin: auto;
@@ -15,19 +15,19 @@ body {
     border-radius: 10px;
 }
 
-/* Main Heading */
+
 h1 {
     text-align: center;
     color: blue;
 }
 
-/* Paragraph */
+
 p {
     text-align: center;
     color: gray;
 }
 
-/* Form Box */
+
 .form-box {
     background-color: lightgray;
     padding: 15px;
@@ -35,20 +35,20 @@ p {
     border-radius: 5px;
 }
 
-/* Form Heading */
+
 h2 {
     text-align: center;
     color: darkblue;
 }
 
-/* Labels */
+
 label {
     display: block;
     margin-top: 10px;
     color: black;
 }
 
-/* Input Fields */
+
 input {
     width: 95%;
     padding: 8px;
@@ -57,7 +57,7 @@ input {
     border-radius: 5px;
 }
 
-/* Buttons */
+
 button {
     width: 100%;
     padding: 10px;
